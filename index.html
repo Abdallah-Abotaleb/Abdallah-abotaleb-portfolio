@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdallah Abotaleb - Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Abdallah Abotaleb" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Abdallah Abotaleb">Abdallah Abotaleb</h1>
+
+          <p class="title">Web &amp; Desktop Developer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:abdallahabotaleb655@gmail.com" class="contact-link">abdallahabotaleb655@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+201004740506" class="contact-link">+20 100 474 0506</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="2001-10-19">October 19, 2001</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Mansoura, Egypt</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I create websites and desktop programs using AI, with deep hands-on experience across both. Last year alone
+            I delivered more than 22 first-tier projects, from concept through production-ready builds.
+          </p>
+
+          <p>
+            I have also worked with the streaming platform <strong>Trovo</strong>, and built a strong presence in gaming
+            and live streaming. I founded <strong>StreamArabia</strong> — a community hub that brought together some of
+            the most recognized streamers in the Middle East.
+          </p>
+
+          <p>
+            Based in Mansoura, Egypt, I combine commerce education with practical development and platform-building to
+            ship products that work for real users and audiences.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Website development</h4>
+
+                <p class="service-item-text">
+                  Modern, responsive websites built for performance, usability, and clean architecture.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="Desktop applications icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Desktop programs</h4>
+
+                <p class="service-item-text">
+                  Cross-platform desktop software tailored to workflow, automation, and business needs.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="AI development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">AI-powered development</h4>
+
+                <p class="service-item-text">
+                  Faster delivery using AI across design, coding, testing, and iteration — without sacrificing quality.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="Streaming icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Streaming &amp; platforms</h4>
+
+                <p class="service-item-text">
+                  Experience with Trovo and building StreamArabia — connecting creators and audiences in the MENA region.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Faculty of Commerce, Mansoura University</h4>
+
+              <span>2020 — 2024</span>
+
+              <p class="timeline-text">
+                Bachelor of Commerce — business and commerce foundation supporting product, marketing, and platform
+                work alongside development.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Independent Developer — Websites &amp; Desktop Apps</h4>
+
+              <span>2024 — Present</span>
+
+              <p class="timeline-text">
+                Building websites and desktop programs with AI-assisted workflows. Delivered 22+ first-tier projects in
+                the past year across web and desktop.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Trovo — Streaming Platform</h4>
+
+              <span>Streaming &amp; creator ecosystem</span>
+
+              <p class="timeline-text">
+                Worked within the Trovo streaming ecosystem, contributing to live content, creator growth, and
+                platform engagement in the gaming space.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">StreamArabia — Founder &amp; Community Builder</h4>
+
+              <span>Gaming &amp; live streaming</span>
+
+              <p class="timeline-text">
+                Created StreamArabia, a hub that connected many of the Middle East's best-known streamers and helped
+                establish my name across gaming and streaming platforms in the region.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="ribbon-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Certificates</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Edrak Data Analysis</h4>
+              <span>Edrak</span>
+              <p class="timeline-text">
+                <a href="./assets/certificates/edrak-data-analysis.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF)</a>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Edrak</h4>
+              <span>Edrak</span>
+              <p class="timeline-text">
+                <a href="./assets/certificates/edrak.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF)</a>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Fundamentals of Digital Marketing</h4>
+              <span>Google / Digital Skills</span>
+              <p class="timeline-text">
+                <a href="./assets/certificates/fundamentals-digital-marketing.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF)</a>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">HP Social Media Marketing</h4>
+              <span>HP Life</span>
+              <p class="timeline-text">
+                <a href="./assets/certificates/hp-social-media-marketing.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF)</a>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Social Media Marketing</h4>
+              <span>HP Life</span>
+              <p class="timeline-text">
+                <a href="./assets/certificates/social-media-certificate.png" target="_blank" rel="noopener noreferrer">View certificate (image)</a>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Your Target Audience</h4>
+              <span>Professional development</span>
+              <p class="timeline-text">
+                <a href="./assets/certificates/certificate-your-target-audience.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF)</a>
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Certificate of Completion</h4>
+              <span>Course completion</span>
+              <p class="timeline-text">
+                <a href="./assets/certificates/certificate-of-completion.pdf" target="_blank" rel="noopener noreferrer">View certificate (PDF)</a>
+              </p>
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">My skills</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Website development</h5>
+                <data value="95">95%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Desktop applications</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">AI-assisted development</h5>
+                <data value="92">92%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 92%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Streaming &amp; community platforms</h5>
+                <data value="88">88%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 88%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Streaming platform</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Applications</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Streaming platform</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Applications</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item project-item--gallery active" data-filter-item data-category="streaming platform"
+              data-project-gallery data-gallery-id="streamarabia">
+
+              <div class="project-gallery-card">
+
+                <div class="project-gallery" data-gallery>
+
+                  <figure class="project-gallery-main">
+                    <img src="./assets/images/streamarabia/streamarabia-1.png" alt="StreamArabia screenshot 1"
+                      loading="lazy" data-gallery-main-img>
+
+                    <button class="project-gallery-btn project-gallery-btn--prev" type="button" data-gallery-prev
+                      aria-label="Previous screenshot">
+                      <ion-icon name="chevron-back-outline"></ion-icon>
+                    </button>
+
+                    <button class="project-gallery-btn project-gallery-btn--next" type="button" data-gallery-next
+                      aria-label="Next screenshot">
+                      <ion-icon name="chevron-forward-outline"></ion-icon>
+                    </button>
+
+                    <button class="project-gallery-expand" type="button" data-gallery-open aria-label="View fullscreen">
+                      <ion-icon name="expand-outline"></ion-icon>
+                    </button>
+
+                    <span class="project-gallery-counter" data-gallery-counter>1 / 5</span>
+                  </figure>
+
+                  <ul class="project-gallery-thumbs" data-gallery-thumbs>
+                    <li>
+                      <button type="button" class="active" data-gallery-index="0" aria-label="Screenshot 1">
+                        <img src="./assets/images/streamarabia/streamarabia-1.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="1" aria-label="Screenshot 2">
+                        <img src="./assets/images/streamarabia/streamarabia-2.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="2" aria-label="Screenshot 3">
+                        <img src="./assets/images/streamarabia/streamarabia-3.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="3" aria-label="Screenshot 4">
+                        <img src="./assets/images/streamarabia/streamarabia-4.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="4" aria-label="Screenshot 5">
+                        <img src="./assets/images/streamarabia/streamarabia-5.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                  </ul>
+
+                </div>
+
+                <h3 class="project-title">StreamArabia</h3>
+
+                <p class="project-gallery-desc">
+                  Gaming &amp; live-streaming community hub connecting top creators across the Middle East.
+                </p>
+
+                <p class="project-category">Streaming platform · 5 screenshots</p>
+
+              </div>
+
+            </li>
+
+            <li class="project-item project-item--gallery active" data-filter-item data-category="applications"
+              data-project-gallery data-gallery-id="spoofer">
+
+              <div class="project-gallery-card">
+
+                <div class="project-gallery" data-gallery>
+
+                  <figure class="project-gallery-main">
+                    <img src="./assets/images/spoofer/spoofer-1.png" alt="Spoofer screenshot 1" loading="lazy"
+                      data-gallery-main-img>
+
+                    <button class="project-gallery-btn project-gallery-btn--prev" type="button" data-gallery-prev
+                      aria-label="Previous screenshot">
+                      <ion-icon name="chevron-back-outline"></ion-icon>
+                    </button>
+
+                    <button class="project-gallery-btn project-gallery-btn--next" type="button" data-gallery-next
+                      aria-label="Next screenshot">
+                      <ion-icon name="chevron-forward-outline"></ion-icon>
+                    </button>
+
+                    <button class="project-gallery-expand" type="button" data-gallery-open aria-label="View fullscreen">
+                      <ion-icon name="expand-outline"></ion-icon>
+                    </button>
+
+                    <span class="project-gallery-counter" data-gallery-counter>1 / 6</span>
+                  </figure>
+
+                  <ul class="project-gallery-thumbs" data-gallery-thumbs>
+                    <li>
+                      <button type="button" class="active" data-gallery-index="0" aria-label="Screenshot 1">
+                        <img src="./assets/images/spoofer/spoofer-1.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="1" aria-label="Screenshot 2">
+                        <img src="./assets/images/spoofer/spoofer-2.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="2" aria-label="Screenshot 3">
+                        <img src="./assets/images/spoofer/spoofer-3.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="3" aria-label="Screenshot 4">
+                        <img src="./assets/images/spoofer/spoofer-4.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="4" aria-label="Screenshot 5">
+                        <img src="./assets/images/spoofer/spoofer-5.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                    <li>
+                      <button type="button" data-gallery-index="5" aria-label="Screenshot 6">
+                        <img src="./assets/images/spoofer/spoofer-6.png" alt="" loading="lazy">
+                      </button>
+                    </li>
+                  </ul>
+
+                </div>
+
+                <h3 class="project-title">Spoofer</h3>
+
+                <p class="project-gallery-desc">
+                  Desktop application with a clean interface and focused workflow — built for performance and ease of use.
+                </p>
+
+                <p class="project-category">Applications · 6 screenshots</p>
+
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <div class="modal-container" data-portfolio-modal>
+
+          <div class="overlay" data-portfolio-overlay></div>
+
+          <div class="portfolio-modal">
+
+            <button class="modal-close-btn" type="button" data-portfolio-modal-close aria-label="Close gallery">
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <figure class="portfolio-modal-figure">
+              <img src="" alt="Project screenshot" data-portfolio-modal-img>
+            </figure>
+
+            <div class="portfolio-modal-nav">
+              <button class="project-gallery-btn" type="button" data-gallery-prev aria-label="Previous screenshot">
+                <ion-icon name="chevron-back-outline"></ion-icon>
+              </button>
+
+              <span class="project-gallery-counter" data-gallery-modal-counter>1 / 1</span>
+
+              <button class="project-gallery-btn" type="button" data-gallery-next aria-label="Next screenshot">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
